@@ -250,12 +250,22 @@ function updateUiList(capturedUrls, filterKeyword) {
             copyToClipboard(buildYtdlpCommand(activeHeaders, url), copyYtdlpBtn, 'copied!', 'yt-dlp');
         };
 
+        const copyAvdlBtn = document.createElement('button');
+        copyAvdlBtn.textContent = 'avdl';
+        Object.assign(copyAvdlBtn.style, COPY_BTN_STYLE, { backgroundColor: '#6f42c1' });
+        attachHoverEffect(copyAvdlBtn);
+        copyAvdlBtn.onclick = (e) => {
+            e.stopPropagation();
+            copyToClipboard(buildAvdlCommand(activeHeaders, url), copyAvdlBtn, 'copied!', 'avdl');
+        };
+
         row.onclick = () => {
             copyToClipboard(buildYtdlpCommand(activeHeaders, url), copyYtdlpBtn, 'copied!', 'yt-dlp');
         };
 
         btnContainer.appendChild(copyUrlBtn);
         btnContainer.appendChild(copyYtdlpBtn);
+        btnContainer.appendChild(copyAvdlBtn);
 
         row.appendChild(urlText);
         row.appendChild(btnContainer);
