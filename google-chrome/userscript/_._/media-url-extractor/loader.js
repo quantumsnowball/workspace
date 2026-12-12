@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         media url extractor
 // @namespace    http://tampermonkey.net/
-// @version      1.5
+// @version      1.6
 // @description  captures m3u8 and mp4 urls without opening devtools
 // @author       you
 // @match        *://*/*
@@ -12,6 +12,7 @@
 // @require      file:///home/<username>/.config/workspace/google-chrome/userscript/_._/media-url-extractor/utils.js
 // @require      file:///home/<username>/.config/workspace/google-chrome/userscript/_._/media-url-extractor/interceptor.js
 // @require      file:///home/<username>/.config/workspace/google-chrome/userscript/_._/media-url-extractor/ytdlp.js
+// @require      file:///home/<username>/.config/workspace/google-chrome/userscript/_._/media-url-extractor/avdl.js
 // @require      file:///home/<username>/.config/workspace/google-chrome/userscript/_._/media-url-extractor/template.js
 // @require      file:///home/<username>/.config/workspace/google-chrome/userscript/_._/media-url-extractor/style.js
 // @require      file:///home/<username>/.config/workspace/google-chrome/userscript/_._/media-url-extractor/ui.js
