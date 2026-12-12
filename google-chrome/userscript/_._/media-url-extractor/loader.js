@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         media url extractor
 // @namespace    http://tampermonkey.net/
-// @version      1.5
+// @version      1.6
 // @description  captures m3u8 and mp4 urls without opening devtools
 // @author       you
 // @match        *://*/*
